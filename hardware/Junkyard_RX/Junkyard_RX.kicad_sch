@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "Junkyard RC Set - receiver board (ESP32)")
-		(date "2026-12-23")
-		(rev "0.1 draft")
+		(date "2027-01-01")
+		(rev "0.2")
 		(company "2B-Tobe")
 		(comment 1 "Junkyard RC Set - GPL v3 - hobby project, not certified")
 		(comment 2 "Module on the back (B.Cu), antenna past the top edge; all other parts on top")
@@ -2846,7 +2846,7 @@
 		)
 		(uuid "87a4416e-d693-586f-b243-4cbf725f3839")
 	)
-	(text "Header row along the bottom edge: servos 1-8, S.BUS out, battery"
+	(text "Header row along the bottom edge: servos 1-8, battery (J11 pin 1 = bind input)"
 		(exclude_from_sim no)
 		(at 30.48 165.1 0)
 		(effects
@@ -2870,7 +2870,7 @@
 		)
 		(uuid "bd9c30e1-efe1-59bb-81e2-892a91c7453f")
 	)
-	(text "Supply 4.5 to 12 V from any servo header or J11 (AO3401A gate limit). The servos take the supply directly.\nBattery measured through R5 10k / R6 4k7 on IO34 (BATT_R_TOP / BATT_R_BOTTOM in the sketch).\nS.BUS on IO33, inverted by the ESP32 itself; servo signals straight from the module, no series resistors."
+	(text "Supply 4.5 to 12 V from any servo header or J11 (AO3401A gate limit). The servos take the supply directly.\nServo 8 (IO27): R5 1 k in series and D3 BAT54WS to 3.3 V, so J9 takes a 5 V PPM when the board is an RF module.\nServos 1-7 straight from the module. J11 pin 1 = bind input (IO23), plug or push button to GND."
 		(exclude_from_sim no)
 		(at 30.48 255 0)
 		(effects
@@ -7628,7 +7628,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "green"
+		(property "Value" "red"
 			(at 347.98 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10776,7 +10776,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "BAT54WS"
 			(at 272.796 201.168 0)
 			(show_name no)
 			(do_not_autoplace no)

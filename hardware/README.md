@@ -17,7 +17,7 @@ Open in KiCad 10: File - Open Project - `Junkyard_RX\Junkyard_RX.kicad_pro` (or 
 | `*.kicad_pro`, `fp-lib-table` | Project with design rules and net classes, and the `Junkyard` footprint library |
 | `*_BOM_JLCPCB.csv` | Parts list for JLCPCB assembly. Module and pin headers are not included: hand-soldered |
 | `*-all-pos.csv` | Placement file for JLCPCB assembly, top side |
-| `Junkyard_TX_schematic.pdf` | RF encoder schematic |
+| `*_schematic.pdf` | Schematic as PDF |
 
 ## Board data (both boards)
 
