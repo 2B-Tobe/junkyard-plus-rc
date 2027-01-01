@@ -94,7 +94,6 @@ maker named here.
 - All members of Mode_Zero, for the inspiration, ideas and discussions behind this project.
 - Espressif, for the ESP32 and ESP8266 Arduino cores and ESP-NOW.
 - KiCad, used for the schematics and boards.
-- Parts of the code and documentation were written with the help of an AI assistant.
 
 ## Licence
 
