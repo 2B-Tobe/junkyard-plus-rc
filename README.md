@@ -89,6 +89,13 @@ damage property: do a failsafe and range check before every use. Not certified (
 and uses a set is responsible for the radio rules where it is used. Not affiliated with Espressif or any other
 maker named here.
 
+## Credits
+
+- All members of Mode_Zero, for the inspiration, ideas and discussions behind this project.
+- Espressif, for the ESP32 and ESP8266 Arduino cores and ESP-NOW.
+- KiCad, used for the schematics and boards.
+- Parts of the code and documentation were written with the help of an AI assistant.
+
 ## Licence
 
 Copyright (C) 2026 Tobe (2B-Tobe). GNU General Public License, version 3 or later. See `LICENSE`.
