@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Junkyard")(type "KiCad")(uri "${KIPRJMOD}/../Junkyard.pretty")(options "")(descr "Junkyard RC Set project footprints"))
+)

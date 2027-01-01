@@ -1,0 +1,7 @@
+*-backups/
+.history/
+*.kicad_prl
+*.lck
+_autosave-*
+fp-info-cache
+gerber/
