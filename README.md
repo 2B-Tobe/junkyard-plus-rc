@@ -74,13 +74,16 @@ For an RF module, set `#define RF_MODULE_BOARD 1` in the transmitter sketch. PPM
 
 | File | Content |
 |---|---|
-| `docs/Junkyard_Plus_Technical_Description.docx` | Technical description |
-| `docs/Junkyard_Bench_Set.docx` | Step-by-step set-up: encoder, ESP32-DevKitC RF module, receiver |
-| `docs/Junkyard_RC_Set.docx` | Simple set |
-| `docs/Junkyard_RC_Plus.docx` | Plus set: settings and first test |
-| `docs/Junkyard_Encoder_Board.docx` | RF encoder board: build and use |
-| `docs/Junkyard_Receiver_Board.docx` | Receiver board: build and use, also as RF module |
-| `docs/Junkyard_Dev_Boards.docx` | Running the set on development boards |
+| `docs/Junkyard_Plus_Technical_Description.pdf` | Technical description |
+| `docs/Junkyard_Bench_Set.pdf` | Step-by-step set-up: encoder, ESP32-DevKitC RF module, receiver |
+| `docs/Junkyard_RC_Set.pdf` | Simple set |
+| `docs/Junkyard_RC_Plus.pdf` | Plus set: settings and first test |
+| `docs/Junkyard_Encoder_Board.pdf` | RF encoder board: build and use |
+| `docs/Junkyard_Receiver_Board.pdf` | Receiver board: build and use, also as RF module |
+| `docs/Junkyard_Dev_Boards.pdf` | Running the set on development boards |
+
+Each document is also in `docs/` as a Word file (`.docx`) for editing. GitHub shows the PDF files in the
+browser; the Word files have to be downloaded.
 
 ## Disclaimer
 
