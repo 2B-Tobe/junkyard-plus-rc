@@ -1,0 +1,44 @@
+# Firmware files built by tools/build_firmware.sh (and by GitHub Actions for each release).
+# One line per file:  name | sketch folder | chip | settings
+#   chip      esp32 = ESP32 Dev Module, esp8285 = DOIT ESP-Mx DevKit (ESP8285)
+#   settings  comma-separated, empty = as in the sketch:
+#             button0   PIN_BUTTON 0 (the BOOT button is the bind button)
+#             led2      PIN_LED 2, LED_ON HIGH (the blue LED on the DOIT DevKit V1)
+#             rfmodule  RF_MODULE_BOARD 1 (PPM in on IO27, no sticks)
+#             servos8   ESP_M_SERVOS 8
+#
+# Simple set
+Simple_TX_EncoderBoard          | JunkyardTX     | esp32   |
+Simple_TX_RXboard-RFmodule      | JunkyardTX     | esp32   | rfmodule
+Simple_TX_DevKitC-sticks        | JunkyardTX     | esp32   | button0
+Simple_TX_DevKitC-RFmodule      | JunkyardTX     | esp32   | button0,rfmodule
+Simple_TX_DevKitV1-RFmodule     | JunkyardTX     | esp32   | button0,led2,rfmodule
+Simple_TX_ESP-M-RFmodule        | JunkyardTX     | esp8285 |
+Simple_RX_RXboard               | JunkyardRX     | esp32   |
+Simple_RX_DevKitC               | JunkyardRX     | esp32   | button0
+Simple_RX_DevKitV1              | JunkyardRX     | esp32   | button0,led2
+Simple_RX_ESP-M                 | JunkyardRX     | esp8285 |
+# Plus set
+Plus_TX_EncoderBoard            | JunkyardPlusTX | esp32   |
+Plus_TX_RXboard-RFmodule        | JunkyardPlusTX | esp32   | rfmodule
+Plus_TX_DevKitC-sticks          | JunkyardPlusTX | esp32   | button0
+Plus_TX_DevKitC-RFmodule        | JunkyardPlusTX | esp32   | button0,rfmodule
+Plus_TX_DevKitV1-RFmodule       | JunkyardPlusTX | esp32   | button0,led2,rfmodule
+Plus_TX_ESP-M-RFmodule          | JunkyardPlusTX | esp8285 |
+Plus_RX_RXboard                 | JunkyardPlusRX | esp32   |
+Plus_RX_DevKitC                 | JunkyardPlusRX | esp32   | button0
+Plus_RX_DevKitV1                | JunkyardPlusRX | esp32   | button0,led2
+Plus_RX_ESP-M-6servos           | JunkyardPlusRX | esp8285 |
+Plus_RX_ESP-M-8servos           | JunkyardPlusRX | esp8285 | servos8
+# Hop set
+Hop_TX_EncoderBoard             | JunkyardHopTX  | esp32   |
+Hop_TX_RXboard-RFmodule         | JunkyardHopTX  | esp32   | rfmodule
+Hop_TX_DevKitC-sticks           | JunkyardHopTX  | esp32   | button0
+Hop_TX_DevKitC-RFmodule         | JunkyardHopTX  | esp32   | button0,rfmodule
+Hop_TX_DevKitV1-RFmodule        | JunkyardHopTX  | esp32   | button0,led2,rfmodule
+Hop_TX_ESP-M-RFmodule           | JunkyardHopTX  | esp8285 |
+Hop_RX_RXboard                  | JunkyardHopRX  | esp32   |
+Hop_RX_DevKitC                  | JunkyardHopRX  | esp32   | button0
+Hop_RX_DevKitV1                 | JunkyardHopRX  | esp32   | button0,led2
+Hop_RX_ESP-M-6servos            | JunkyardHopRX  | esp8285 |
+Hop_RX_ESP-M-8servos            | JunkyardHopRX  | esp8285 | servos8
