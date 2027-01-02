@@ -80,7 +80,8 @@ No Arduino IDE needed: download a `.bin` file from the
 3. Flash address **0x0**, choose the `.bin` file, click **Program**.
 4. Press EN/reset or switch the board off and on.
 
-There is one file per set, board and role; the release page explains the names. Boards without USB (the
+There is one file per set, board and role; the release page explains the names. Full procedure, also for
+making new files after a code change: `docs/Junkyard_Firmware.pdf`. Boards without USB (the
 Junkyard receiver board) need a 3.3 V USB-serial adapter on J1 (TX to RX, RX to TX, GND) and BOOT held while
 switching on. Other settings, such as long range mode, need the sketch and the Arduino IDE.
 The files are built by GitHub Actions from `tools/variants.txt` with `tools/build_firmware.sh`.
@@ -96,6 +97,7 @@ The files are built by GitHub Actions from `tools/variants.txt` with `tools/buil
 | `docs/Junkyard_Encoder_Board.pdf` | RF encoder board: build and use |
 | `docs/Junkyard_Receiver_Board.pdf` | Receiver board: build and use, also as RF module |
 | `docs/Junkyard_Dev_Boards.pdf` | Running the set on development boards |
+| `docs/Junkyard_Firmware.pdf` | Flashing the ready-made files, and making new ones after a code change |
 
 Each document is also in `docs/` as a Word file (`.docx`) for editing. GitHub shows the PDF files in the
 browser; the Word files have to be downloaded.
