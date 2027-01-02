@@ -70,6 +70,21 @@ For an RF module, set `#define RF_MODULE_BOARD 1` in the transmitter sketch. PPM
 3. **Safety.** Throttle is sent as low until the throttle input has been at low once. After 0.5 s without
    packets the receiver sets throttle low and centres the rest (or holds, if chosen).
 
+## Ready-to-flash firmware
+
+No Arduino IDE needed: download a `.bin` file from the
+[Releases](https://github.com/2B-Tobe/junkyard-plus-rc/releases) page and flash it from the browser.
+
+1. Open https://espressif.github.io/esptool-js/ in Chrome or Edge.
+2. Baud rate 921600 (115200 if it fails), click **Connect** and choose the board's COM port.
+3. Flash address **0x0**, choose the `.bin` file, click **Program**.
+4. Press EN/reset or switch the board off and on.
+
+There is one file per set, board and role; the release page explains the names. Boards without USB (the
+Junkyard receiver board) need a 3.3 V USB-serial adapter on J1 (TX to RX, RX to TX, GND) and BOOT held while
+switching on. Other settings, such as long range mode, need the sketch and the Arduino IDE.
+The files are built by GitHub Actions from `tools/variants.txt` with `tools/build_firmware.sh`.
+
 ## Documents
 
 | File | Content |
